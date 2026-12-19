@@ -2,7 +2,7 @@
 # Dockerfile for urlwatch
 #
 
-FROM alpine:3.24
+FROM alpine:3.25
 MAINTAINER EasyPi Software Foundation
 
 ARG URLWATCH_VERSION

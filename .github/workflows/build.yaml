@@ -25,4 +25,4 @@ jobs:
         with:
           image_name: 'easypi/urlwatch'
           version_arg: 'URLWATCH_VERSION'
-          version_value: '2.29'
+          version_value: '2.30'
